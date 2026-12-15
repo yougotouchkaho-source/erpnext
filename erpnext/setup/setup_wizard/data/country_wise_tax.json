@@ -4615,9 +4615,9 @@
 	},
 
 	"Russian Federation": {
-		"Russia VAT 18%": {
-			"account_name": "VAT 18%",
-			"tax_rate": 18.00,
+		"Russia VAT 22%": {
+			"account_name": "VAT 22%",
+			"tax_rate": 22.00,
 			"default": 1
 		},
 		"Russia VAT 10%": {
